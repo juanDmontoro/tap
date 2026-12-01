@@ -185,7 +185,7 @@ Prof.&nbsp;Juan D. Montoro-Pons | 2026/27
 <p>&nbsp;</p>
 <div class="columns">
 <div class="column" style="width:52%;">
-<div id="1228ef1f" class="cell" data-execution_count="3">
+<div id="6f0439eb" class="cell" data-execution_count="3">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -211,7 +211,7 @@ Prof.&nbsp;Juan D. Montoro-Pons | 2026/27
 <p>&nbsp;</p>
 <div class="columns">
 <div class="column" style="width:52%;">
-<div id="5b14b9e6" class="cell" data-execution_count="4">
+<div id="cd810fca" class="cell" data-execution_count="4">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -258,7 +258,7 @@ Prof.&nbsp;Juan D. Montoro-Pons | 2026/27
 <p>&nbsp;</p>
 <div class="columns">
 <div class="column" style="width:52%;">
-<div id="2b13f54c" class="cell" data-execution_count="6">
+<div id="7113631f" class="cell" data-execution_count="6">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -292,11 +292,11 @@ Prof.&nbsp;Juan D. Montoro-Pons | 2026/27
 <p>&nbsp;</p>
 <div class="columns">
 <div class="column" style="width:52%;">
-<div id="0faf90e0" class="cell" data-execution_count="7">
+<div id="9d851b63" class="cell" data-execution_count="7">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
-<p><img data-src="06_mlp_files/figure-revealjs/cell-8-output-1.png" alt="Diagrama de una red con tres predictores a la izquierda, x1, x2 y xp, una capa oculta de cuatro neuronas en el centro, h1, h2, h3 y hK, y una salida f a la derecha. Cada predictor está unido a todas las neuronas, con el peso w_jk rotulado en una de las líneas, y cada neurona está unida a la salida, con el peso beta_k rotulado en una."></p>
+<p><img data-src="06_mlp_files/figure-revealjs/cell-8-output-1.png" alt="Diagrama de una red con tres predictores a la izquierda, x1, x2 y xp, una capa oculta de cuatro neuronas en el centro, h1, h2, h3 y hK, y una salida f a la derecha. Cada predictor está unido a todas las neuronas, con el peso w_kj rotulado en una de las líneas, y cada neurona está unida a la salida, con el peso beta_k rotulado en una."></p>
 </figure>
 </div>
 </div>
@@ -306,7 +306,7 @@ Prof.&nbsp;Juan D. Montoro-Pons | 2026/27
 </div><div class="column" style="width:44%;">
 <p><span class="math display">\[\underbrace{(p + 1)\,K}_{\text{capa oculta}} \;+\; \underbrace{K + 1}_{\text{salida}}\]</span></p>
 <ul>
-<li>Cada una de las <span class="math inline">\(K\)</span> neuronas tiene un peso <span class="math inline">\(w_{jk}\)</span> por predictor y un término independiente. La salida tiene un peso <span class="math inline">\(\beta_k\)</span> por neurona y una constante.</li>
+<li>Cada una de las <span class="math inline">\(K\)</span> neuronas tiene un peso <span class="math inline">\(w_{kj}\)</span> por predictor y un término independiente. La salida tiene un peso <span class="math inline">\(\beta_k\)</span> por neurona y una constante.</li>
 <li>Con 46 columnas de los anuncios y 50 neuronas, 2401 pesos. La regresión lineal tiene 47.</li>
 </ul>
 <div class="panel-tabset">
@@ -473,7 +473,7 @@ Prof.&nbsp;Juan D. Montoro-Pons | 2026/27
 <p>&nbsp;</p>
 <div class="columns">
 <div class="column" style="width:52%;">
-<div id="4beef201" class="cell" data-execution_count="9">
+<div id="55d37542" class="cell" data-execution_count="9">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -610,7 +610,7 @@ Prof.&nbsp;Juan D. Montoro-Pons | 2026/27
 <p>&nbsp;</p>
 <div class="columns">
 <div class="column" style="width:52%;">
-<div id="4096a32b" class="cell" data-execution_count="11">
+<div id="b4b7b0cf" class="cell" data-execution_count="11">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -707,7 +707,7 @@ Prof.&nbsp;Juan D. Montoro-Pons | 2026/27
 <p>&nbsp;</p>
 <div class="columns">
 <div class="column" style="width:52%;">
-<div id="fb3d3cd9" class="cell" data-execution_count="12">
+<div id="8f218a4a" class="cell" data-execution_count="12">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -789,7 +789,7 @@ Prof.&nbsp;Juan D. Montoro-Pons | 2026/27
 <td>0,433</td>
 <td>0,321</td>
 <td>0,337</td>
-<td>8,75</td>
+<td>8,89</td>
 </tr>
 <tr class="odd">
 <td>SVR con núcleo RBF (<span class="math inline">\(C\)</span> = 1, <span class="math inline">\(\gamma\)</span> = 0,1)</td>
@@ -803,7 +803,7 @@ Prof.&nbsp;Juan D. Montoro-Pons | 2026/27
 <td>0,314</td>
 <td>0,233</td>
 <td>0,652</td>
-<td>3,14</td>
+<td>3,13</td>
 </tr>
 <tr class="odd">
 <td>XGBoost (2000 árboles)</td>
@@ -959,7 +959,7 @@ Prof.&nbsp;Juan D. Montoro-Pons | 2026/27
 <section id="section" class="slide level2" data-background-color="#447099">
 <h2></h2>
 <div class="closing">
-<div id="f47865f8" class="cell" data-execution_count="14">
+<div id="9f80b3cf" class="cell" data-execution_count="14">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
